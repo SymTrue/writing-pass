@@ -6,7 +6,7 @@ The check refuses a skipped stage, an outline that did not change, a number or n
 
 ## Install
 
-You need Python 3 and Git. The scripts use the standard library only. Tested on Windows with Python 3.14. Commands run as python -X utf8 and python -m unittest.
+You need Python 3 and Git. The scripts use the standard library only. Tested on Windows with Python 3.14.
 
 ```
 git clone https://github.com/SymTrue/writing-pass
@@ -18,7 +18,7 @@ Then copy the folders inside `writing-pass/skills/` into `~/.claude/skills/`. If
 
 `un-slop` is a separate download from its author, markpyvo. That repository has no licence file, so its text is not included here.
 
-Last, open `voice-guide/SKILL.md` and fill in the section about your own voice. Left blank, the pass can only enforce the general rules.
+Last, open `voice-guide/SKILL.md` and fill in the section about your own voice. Left blank, the pass can only enforce the general rules. If you already keep your own style skill at `human-writing/SKILL.md`, the pass reads that in place of `voice-guide`.
 
 ## Use
 

@@ -21,7 +21,7 @@ Clean scanner output alone proves nothing: scanners catch only the mechanical te
 ## Order (do every step; read each skill file, do not work from memory)
 
 1. **Facts first.** Draft from the real facts file. Note the names, numbers, prices, dates and quotes that must not change.
-2. **Voice and hard bans:** `voice-guide/SKILL.md`.
+2. **Voice and hard bans:** `voice-guide/SKILL.md`. If you have your own `human-writing` skill installed, `full_pass.py` prints that one instead; read it.
 3. **Structure:** `un-slop/SKILL.md` (structure pass first). Installed separately, see the README.
 4. **Surface tells:** `humanizer/SKILL.md`.
 5. **Discourse tells:** `structural-humanizer/SKILL.md`. For pieces under about 100 words most audits do not apply: say "not applicable", do not invent structure.

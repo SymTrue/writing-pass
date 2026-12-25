@@ -13,7 +13,14 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SKILLS = HERE.parents[1]
-DOCS = ['voice-guide/SKILL.md', 'un-slop/SKILL.md', 'humanizer/SKILL.md', 'humanizer/references/copy-tells.md',
+
+
+def voice_doc(skills):
+    """Your own human-writing skill, if you have one, takes the place of the bundled voice guide."""
+    return 'human-writing/SKILL.md' if (skills / 'human-writing/SKILL.md').is_file() else 'voice-guide/SKILL.md'
+
+
+DOCS = [voice_doc(SKILLS), 'un-slop/SKILL.md', 'humanizer/SKILL.md', 'humanizer/references/copy-tells.md',
         'structural-humanizer/SKILL.md', 'structural-humanizer/references/genre-calibration.md']
 PARTS = {1: DOCS[:2], 2: DOCS[2:3], 3: DOCS[3:]}
 # Receipts live outside any project, so every session and profile sees the same ones.

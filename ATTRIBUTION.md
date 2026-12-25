@@ -11,6 +11,7 @@ The `LICENSE` file (MIT) covers the work written for this repository: `full_pass
 ## Not included
 
 - **un-slop** by [markpyvo](https://github.com/markpyvo/un-slop). That repository has no licence file, so its text is not copied here. You install it from the author (tested at commit 38171b1).
+- **human-writing**, a style guide the author's own setup uses. Its author and licence could not be established, so it is not copied here. `voice-guide` is written for this repository and fills that step. If you have a `human-writing` skill of your own, the pass reads it instead.
 
 ## Wikipedia (CC BY-SA 4.0)
 

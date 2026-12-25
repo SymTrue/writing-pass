@@ -65,4 +65,10 @@ class Added(unittest.TestCase):
     def test_dm_and_titles(self):
         self.assertEqual(fp.unknown('Send a DM now. Test it against She talks here.','x',['She talks here']),[])
         self.assertEqual(fp.unknown('Test it against She talks to Bilal.','x',['She talks to Bilal']),['Bilal'])
+class VoiceDoc(unittest.TestCase):
+    def test_own_guide_wins(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(fp.voice_doc(Path(d)),'voice-guide/SKILL.md')
+            (Path(d)/'human-writing').mkdir();(Path(d)/'human-writing/SKILL.md').write_text('x','utf8')
+            self.assertEqual(fp.voice_doc(Path(d)),'human-writing/SKILL.md')
 if __name__=='__main__':unittest.main()
