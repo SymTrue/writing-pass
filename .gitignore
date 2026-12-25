@@ -1,0 +1,4 @@
+skills/un-slop/
+__pycache__/
+*.pyc
+piece*.json
